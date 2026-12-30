@@ -1,0 +1,6 @@
+{
+  "name": "K3 Photofusion — Wedding & Portrait Lookbook",
+  "description": "An editorial fine-art wedding and portrait photography portfolio crafted as a private, link-shareable digital lookbook for K3 Photofusion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
